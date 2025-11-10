@@ -1,0 +1,118 @@
+📚 Actividades de Machine Learning - trabajo final
+
+Este proyecto es una interfaz web interactiva que permite experimentar con tres actividades de Machine Learning utilizando HTML, CSS, JavaScript, y librerías de ML como TensorFlow.js, MobileNet, y ml5.js.
+
+📝 Contenido del Proyecto
+
+El proyecto contiene un archivo principal index.html que incluye:
+
+Actividad 1: Identificación de Imágenes
+
+Permite cargar imágenes (JPG, PNG, GIF) para que el modelo MobileNet las identifique.
+
+Muestra los resultados de predicción con porcentaje de confianza.
+
+Permite arrastrar y soltar imágenes en el área de carga.
+
+Actividad 2: Login con Canvas
+
+Sistema de login sin base de datos.
+
+Los usuarios se validan mediante nombre de usuario, contraseña y código visual dibujado en un canvas.
+
+Permite limpiar el canvas y dibujar el código de seguridad.
+
+Usuarios predefinidos:
+
+- luna | 123456 | sol
+- mario | abcdef | estrella
+- ana | 789101 | corazon
+
+
+Actividad 3: Reconocimiento de Objetos con Teachable Machine
+
+Accede a la cámara web y detecta objetos en tiempo real.
+
+Modelo entrenado con Teachable Machine.
+
+Muestra el objeto detectado y el porcentaje de confianza.
+
+Permite leer en voz alta el resultado mediante síntesis de voz.
+
+🛠 Tecnologías Utilizadas
+
+HTML5, CSS3 y JavaScript
+
+TensorFlow.js → Para cargar y usar modelos de Machine Learning en el navegador.
+
+MobileNet → Modelo preentrenado para reconocimiento de imágenes.
+
+ml5.js → Librería de alto nivel para Machine Learning en el navegador.
+
+SpeechSynthesis API → Para convertir texto a voz.
+
+Dentro del HTML:
+
+Contenedor principal .container
+
+Páginas internas para cada actividad:
+
+#index-page → Página principal con botones de navegación
+
+#activity1 → Identificación de imágenes
+
+#activity2 → Login con canvas
+
+#activity3 → Reconocimiento de objetos
+
+Scripts embebidos para:
+
+Navegación entre actividades
+
+Carga y clasificación de imágenes
+
+Validación de login
+
+Captura de video y predicción en tiempo real
+
+🚀 Cómo usar el proyecto
+
+Abrir el archivo index.html en un navegador moderno (Chrome, Edge, Firefox).
+
+Seleccionar la actividad deseada:
+
+Actividad 1: Subir o arrastrar una imagen para identificarla.
+
+Actividad 2: Ingresar un usuario, contraseña y dibujar el código de seguridad.
+
+Actividad 3: Iniciar la cámara y detectar objetos.
+
+Visualizar resultados en pantalla y/o escuchar el resultado mediante síntesis de voz.
+
+👨‍💻 Notas importantes
+
+Actividad 2: No utiliza base de datos, solo valida usuarios predefinidos.
+
+Actividad 3: Requiere reemplazar YOUR_MODEL_URL con la URL del modelo entrenado en Teachable Machine.
+
+Se recomienda usar navegador actualizado y permitir acceso a la cámara para la actividad 3.
+
+🎨 Diseño
+
+Interfaz con gradientes modernos y botones interactivos.
+
+Responsive para diferentes tamaños de pantalla.
+
+Animaciones suaves en carga y navegación de actividades.
+
+📌 Créditos
+
+Librerías:
+
+TensorFlow.js
+
+ml5.js
+
+MobileNet
+
+Inspiración en ejemplos de Teachable Machine de Google.
